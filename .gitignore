@@ -9,3 +9,4 @@ demo.db
 # Virtual environments
 .venv
 .env
+uv.lock
